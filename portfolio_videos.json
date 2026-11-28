@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-11-27",
+    "updated": "2026-11-28",
     "total_videos": 324,
-    "total_views_raw": 61144250,
+    "total_views_raw": 61144566,
     "total_views": "61.14M",
     "total_likes": "1.44M",
-    "total_comments": "55.34K"
+    "total_comments": "55.33K"
   },
   "channels": {
     "Coding with Lewis": {
       "video_count": 224,
-      "total_views": 55680731,
+      "total_views": 55681027,
       "subscribers": "762K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 40751,
+      "total_views": 40771,
       "subscribers": "497",
       "verified": true
     },
@@ -2319,8 +2319,8 @@
       "youtube_id": "mdAp4GRDD7A",
       "youtube_url": "https://www.youtube.com/watch?v=mdAp4GRDD7A",
       "thumbnail": "https://i.ytimg.com/vi/mdAp4GRDD7A/mqdefault.jpg",
-      "views": 87833,
-      "views_formatted": "87.83K",
+      "views": 88067,
+      "views_formatted": "88.07K",
       "likes_formatted": "0",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
@@ -2544,8 +2544,8 @@
       "youtube_id": "Cew4tF16n-o",
       "youtube_url": "https://www.youtube.com/watch?v=Cew4tF16n-o",
       "thumbnail": "https://i.ytimg.com/vi/Cew4tF16n-o/mqdefault.jpg",
-      "views": 69032,
-      "views_formatted": "69.03K",
+      "views": 69094,
+      "views_formatted": "69.09K",
       "likes_formatted": "0",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
@@ -4541,7 +4541,7 @@
       "thumbnail": "https://i.ytimg.com/vi/QC2pbLfLXOw/mqdefault.jpg",
       "views": 6881,
       "views_formatted": "6.88K",
-      "likes_formatted": "294",
+      "likes_formatted": "293",
       "channel_name": "Will.",
       "channel_subscribers": "497",
       "channel_yt_link": "https://youtube.com/@cocoasulphur",
@@ -4599,8 +4599,8 @@
       "youtube_id": "OR1SdNy7MyE",
       "youtube_url": "https://www.youtube.com/watch?v=OR1SdNy7MyE",
       "thumbnail": "https://i.ytimg.com/vi/OR1SdNy7MyE/mqdefault.jpg",
-      "views": 1848,
-      "views_formatted": "1.85K",
+      "views": 1866,
+      "views_formatted": "1.87K",
       "likes_formatted": "50",
       "channel_name": "Will.",
       "channel_subscribers": "497",
@@ -4614,7 +4614,7 @@
       "youtube_id": "BtehhblZVq4",
       "youtube_url": "https://www.youtube.com/watch?v=BtehhblZVq4",
       "thumbnail": "https://i.ytimg.com/vi/BtehhblZVq4/mqdefault.jpg",
-      "views": 1768,
+      "views": 1770,
       "views_formatted": "1.77K",
       "likes_formatted": "49",
       "channel_name": "Will.",
