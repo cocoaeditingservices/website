@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-11-28",
+    "updated": "2026-11-29",
     "total_videos": 324,
-    "total_views_raw": 61144566,
-    "total_views": "61.14M",
+    "total_views_raw": 61145587,
+    "total_views": "61.15M",
     "total_likes": "1.44M",
     "total_comments": "55.33K"
   },
   "channels": {
     "Coding with Lewis": {
       "video_count": 224,
-      "total_views": 55681027,
+      "total_views": 55682043,
       "subscribers": "762K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 40771,
+      "total_views": 40776,
       "subscribers": "497",
       "verified": true
     },
@@ -1460,6 +1460,21 @@
       "ytjobs_id": "1207861"
     },
     {
+      "title": "The Cloudflare Outage EXPLAINED",
+      "youtube_id": "M-qMklGGFLU",
+      "youtube_url": "https://www.youtube.com/watch?v=M-qMklGGFLU",
+      "thumbnail": "https://i.ytimg.com/vi/M-qMklGGFLU/mqdefault.jpg",
+      "views": 160712,
+      "views_formatted": "160.71K",
+      "likes_formatted": "0",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "762K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "2320175"
+    },
+    {
       "title": "These Apps Cost $140. So I Rebuilt them for FREE.",
       "youtube_id": "IwhvN_Y9CVk",
       "youtube_url": "https://www.youtube.com/watch?v=IwhvN_Y9CVk",
@@ -1473,21 +1488,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "588856"
-    },
-    {
-      "title": "The Cloudflare Outage EXPLAINED",
-      "youtube_id": "M-qMklGGFLU",
-      "youtube_url": "https://www.youtube.com/watch?v=M-qMklGGFLU",
-      "thumbnail": "https://i.ytimg.com/vi/M-qMklGGFLU/mqdefault.jpg",
-      "views": 159887,
-      "views_formatted": "159.89K",
-      "likes_formatted": "0",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "762K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "2320175"
     },
     {
       "title": "McDonalds AI LEAKS 64,000,000 job applicants 🤦‍♂️",
@@ -3414,9 +3414,9 @@
       "youtube_id": "cjoYPSbzHV0",
       "youtube_url": "https://www.youtube.com/watch?v=cjoYPSbzHV0",
       "thumbnail": "https://i.ytimg.com/vi/cjoYPSbzHV0/mqdefault.jpg",
-      "views": 9588,
-      "views_formatted": "9.59K",
-      "likes_formatted": "514",
+      "views": 9779,
+      "views_formatted": "9.78K",
+      "likes_formatted": "515",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
       "channel_yt_link": "https://youtube.com/@codingwithlewis",
@@ -4554,7 +4554,7 @@
       "youtube_id": "UloUYTnrceo",
       "youtube_url": "https://www.youtube.com/watch?v=UloUYTnrceo",
       "thumbnail": "https://i.ytimg.com/vi/UloUYTnrceo/mqdefault.jpg",
-      "views": 5158,
+      "views": 5162,
       "views_formatted": "5.16K",
       "likes_formatted": "149",
       "channel_name": "Will.",
@@ -4674,7 +4674,7 @@
       "youtube_id": "zAjMqv3SI2g",
       "youtube_url": "https://www.youtube.com/watch?v=zAjMqv3SI2g",
       "thumbnail": "https://i.ytimg.com/vi/zAjMqv3SI2g/mqdefault.jpg",
-      "views": 1490,
+      "views": 1491,
       "views_formatted": "1.49K",
       "likes_formatted": "41",
       "channel_name": "Will.",
