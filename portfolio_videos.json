@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-11-30",
-    "total_videos": 324,
-    "total_views_raw": 61146902,
+    "updated": "2026-12-02",
+    "total_videos": 325,
+    "total_views_raw": 61150971,
     "total_views": "61.15M",
     "total_likes": "1.44M",
     "total_comments": "55.33K"
   },
   "channels": {
     "Coding with Lewis": {
-      "video_count": 224,
-      "total_views": 55683115,
+      "video_count": 225,
+      "total_views": 55687175,
       "subscribers": "762K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 40822,
+      "total_views": 40831,
       "subscribers": "497",
       "verified": true
     },
@@ -3425,6 +3425,21 @@
       "ytjobs_id": "2320464"
     },
     {
+      "title": "The Biggest Game in the World crashed for 73 hours",
+      "youtube_id": "lNqw1fSodDg",
+      "youtube_url": "https://www.youtube.com/watch?v=lNqw1fSodDg",
+      "thumbnail": "https://i.ytimg.com/vi/lNqw1fSodDg/mqdefault.jpg",
+      "views": 4060,
+      "views_formatted": "4.06K",
+      "likes_formatted": "153",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "762K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "3971040"
+    },
+    {
       "title": "Creator of SQLite on Turso, AI, and 26 Years of Code",
       "youtube_id": "x8_ZZhRL3YU",
       "youtube_url": "https://www.youtube.com/watch?v=x8_ZZhRL3YU",
@@ -4749,7 +4764,7 @@
       "youtube_id": "y0w8URdR0go",
       "youtube_url": "https://www.youtube.com/watch?v=y0w8URdR0go",
       "thumbnail": "https://i.ytimg.com/vi/y0w8URdR0go/mqdefault.jpg",
-      "views": 1282,
+      "views": 1283,
       "views_formatted": "1.28K",
       "likes_formatted": "26",
       "channel_name": "Will.",
@@ -4764,8 +4779,8 @@
       "youtube_id": "PMO9y1m2Fbw",
       "youtube_url": "https://www.youtube.com/watch?v=PMO9y1m2Fbw",
       "thumbnail": "https://i.ytimg.com/vi/PMO9y1m2Fbw/mqdefault.jpg",
-      "views": 1264,
-      "views_formatted": "1.26K",
+      "views": 1272,
+      "views_formatted": "1.27K",
       "likes_formatted": "26",
       "channel_name": "Will.",
       "channel_subscribers": "497",
