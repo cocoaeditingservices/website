@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "total_videos": 325,
-    "total_views_raw": 61150971,
-    "total_views": "61.15M",
-    "total_likes": "1.44M",
-    "total_comments": "55.33K"
+    "total_views_raw": 61200095,
+    "total_views": "61.2M",
+    "total_likes": "1.45M",
+    "total_comments": "55.4K"
   },
   "channels": {
     "Coding with Lewis": {
       "video_count": 225,
-      "total_views": 55687175,
+      "total_views": 55736282,
       "subscribers": "762K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 40831,
+      "total_views": 40848,
       "subscribers": "497",
       "verified": true
     },
@@ -665,6 +665,21 @@
       "ytjobs_id": "868687"
     },
     {
+      "title": "WordPress Is Eating Itself Alive",
+      "youtube_id": "AC8zIESRyVs",
+      "youtube_url": "https://www.youtube.com/watch?v=AC8zIESRyVs",
+      "thumbnail": "https://i.ytimg.com/vi/AC8zIESRyVs/mqdefault.jpg",
+      "views": 354279,
+      "views_formatted": "354.28K",
+      "likes_formatted": "6.07K",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "762K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "3514123"
+    },
+    {
       "title": "5 Ways to Build a Desktop App in 2024 👩‍💻 #software #programming #technology #desktop  #code",
       "youtube_id": "k0m5j45_nSg",
       "youtube_url": "https://www.youtube.com/watch?v=k0m5j45_nSg",
@@ -813,21 +828,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "637434"
-    },
-    {
-      "title": "WordPress Is Eating Itself Alive",
-      "youtube_id": "AC8zIESRyVs",
-      "youtube_url": "https://www.youtube.com/watch?v=AC8zIESRyVs",
-      "thumbnail": "https://i.ytimg.com/vi/AC8zIESRyVs/mqdefault.jpg",
-      "views": 306833,
-      "views_formatted": "306.83K",
-      "likes_formatted": "5.29K",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "762K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "3514123"
     },
     {
       "title": "The BRAINROT programming language 💀 #software #programming #technology #code #development #memes",
@@ -2904,8 +2904,8 @@
       "youtube_id": "nz0_wi1T578",
       "youtube_url": "https://www.youtube.com/watch?v=nz0_wi1T578",
       "thumbnail": "https://i.ytimg.com/vi/nz0_wi1T578/mqdefault.jpg",
-      "views": 41279,
-      "views_formatted": "41.28K",
+      "views": 41313,
+      "views_formatted": "41.31K",
       "likes_formatted": "1.31K",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
@@ -3429,9 +3429,9 @@
       "youtube_id": "lNqw1fSodDg",
       "youtube_url": "https://www.youtube.com/watch?v=lNqw1fSodDg",
       "thumbnail": "https://i.ytimg.com/vi/lNqw1fSodDg/mqdefault.jpg",
-      "views": 4060,
-      "views_formatted": "4.06K",
-      "likes_formatted": "153",
+      "views": 5687,
+      "views_formatted": "5.69K",
+      "likes_formatted": "223",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
       "channel_yt_link": "https://youtube.com/@codingwithlewis",
@@ -4554,7 +4554,7 @@
       "youtube_id": "QC2pbLfLXOw",
       "youtube_url": "https://www.youtube.com/watch?v=QC2pbLfLXOw",
       "thumbnail": "https://i.ytimg.com/vi/QC2pbLfLXOw/mqdefault.jpg",
-      "views": 6881,
+      "views": 6882,
       "views_formatted": "6.88K",
       "likes_formatted": "293",
       "channel_name": "Will.",
@@ -4614,8 +4614,8 @@
       "youtube_id": "OR1SdNy7MyE",
       "youtube_url": "https://www.youtube.com/watch?v=OR1SdNy7MyE",
       "thumbnail": "https://i.ytimg.com/vi/OR1SdNy7MyE/mqdefault.jpg",
-      "views": 1866,
-      "views_formatted": "1.87K",
+      "views": 1878,
+      "views_formatted": "1.88K",
       "likes_formatted": "50",
       "channel_name": "Will.",
       "channel_subscribers": "497",
@@ -4640,6 +4640,21 @@
       "ytjobs_id": "3625565"
     },
     {
+      "title": "Why Don't Games Look Like This Anymore?",
+      "youtube_id": "FfPjm9Dnf-E",
+      "youtube_url": "https://www.youtube.com/watch?v=FfPjm9Dnf-E",
+      "thumbnail": "https://i.ytimg.com/vi/FfPjm9Dnf-E/mqdefault.jpg",
+      "views": 1615,
+      "views_formatted": "1.62K",
+      "likes_formatted": "38",
+      "channel_name": "Will.",
+      "channel_subscribers": "497",
+      "channel_yt_link": "https://youtube.com/@cocoasulphur",
+      "channel_verified": true,
+      "ytjobs_channel_id": 218058,
+      "ytjobs_id": "3600373"
+    },
+    {
       "title": "IBM Paid Him £54,000 A Year To Stay Home",
       "youtube_id": "cnEHGpgHLd0",
       "youtube_url": "https://www.youtube.com/watch?v=cnEHGpgHLd0",
@@ -4653,21 +4668,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 218058,
       "ytjobs_id": "3726019"
-    },
-    {
-      "title": "Why Don't Games Look Like This Anymore?",
-      "youtube_id": "FfPjm9Dnf-E",
-      "youtube_url": "https://www.youtube.com/watch?v=FfPjm9Dnf-E",
-      "thumbnail": "https://i.ytimg.com/vi/FfPjm9Dnf-E/mqdefault.jpg",
-      "views": 1612,
-      "views_formatted": "1.61K",
-      "likes_formatted": "38",
-      "channel_name": "Will.",
-      "channel_subscribers": "497",
-      "channel_yt_link": "https://youtube.com/@cocoasulphur",
-      "channel_verified": true,
-      "ytjobs_channel_id": 218058,
-      "ytjobs_id": "3600373"
     },
     {
       "title": "3D Movies Were A Cash Grab, And We Fell For It",
@@ -4884,8 +4884,8 @@
       "youtube_id": "wxcx0a5hEZ4",
       "youtube_url": "https://www.youtube.com/watch?v=wxcx0a5hEZ4",
       "thumbnail": "https://i.ytimg.com/vi/wxcx0a5hEZ4/mqdefault.jpg",
-      "views": 217,
-      "views_formatted": "217",
+      "views": 218,
+      "views_formatted": "218",
       "likes_formatted": "9",
       "channel_name": "Will.",
       "channel_subscribers": "497",
