@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-11",
-    "total_videos": 326,
-    "total_views_raw": 61227716,
-    "total_views": "61.23M",
+    "updated": "2026-12-12",
+    "total_videos": 327,
+    "total_views_raw": 61244164,
+    "total_views": "61.24M",
     "total_likes": "1.45M",
-    "total_comments": "55.43K"
+    "total_comments": "55.45K"
   },
   "channels": {
     "Coding with Lewis": {
-      "video_count": 226,
-      "total_views": 55763797,
+      "video_count": 227,
+      "total_views": 55780237,
       "subscribers": "762K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 40933,
+      "total_views": 40941,
       "subscribers": "497",
       "verified": true
     },
@@ -3365,6 +3365,21 @@
       "ytjobs_id": "3280416"
     },
     {
+      "title": "The Most Famous Cleaning Software had a Backdoor...",
+      "youtube_id": "apTVeVq24Gs",
+      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
+      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
+      "views": 16302,
+      "views_formatted": "16.3K",
+      "likes_formatted": "0",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "762K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "4027729"
+    },
+    {
       "title": "I Built a Winamp Clone on a 20-Year-old Mac",
       "youtube_id": "CtO3ChufJT8",
       "youtube_url": "https://www.youtube.com/watch?v=CtO3ChufJT8",
@@ -3429,9 +3444,9 @@
       "youtube_id": "LkeMENzR9Kk",
       "youtube_url": "https://www.youtube.com/watch?v=LkeMENzR9Kk",
       "thumbnail": "https://i.ytimg.com/vi/LkeMENzR9Kk/mqdefault.jpg",
-      "views": 9384,
-      "views_formatted": "9.38K",
-      "likes_formatted": "490",
+      "views": 9522,
+      "views_formatted": "9.52K",
+      "likes_formatted": "497",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
       "channel_yt_link": "https://youtube.com/@codingwithlewis",
@@ -4779,7 +4794,7 @@
       "youtube_id": "y0w8URdR0go",
       "youtube_url": "https://www.youtube.com/watch?v=y0w8URdR0go",
       "thumbnail": "https://i.ytimg.com/vi/y0w8URdR0go/mqdefault.jpg",
-      "views": 1285,
+      "views": 1292,
       "views_formatted": "1.29K",
       "likes_formatted": "26",
       "channel_name": "Will.",
@@ -4854,8 +4869,8 @@
       "youtube_id": "OZFVg2VyUcc",
       "youtube_url": "https://www.youtube.com/watch?v=OZFVg2VyUcc",
       "thumbnail": "https://i.ytimg.com/vi/OZFVg2VyUcc/mqdefault.jpg",
-      "views": 425,
-      "views_formatted": "425",
+      "views": 426,
+      "views_formatted": "426",
       "likes_formatted": "17",
       "channel_name": "Will.",
       "channel_subscribers": "497",
