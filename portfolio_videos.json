@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "total_videos": 327,
-    "total_views_raw": 61244164,
-    "total_views": "61.24M",
+    "total_views_raw": 61247578,
+    "total_views": "61.25M",
     "total_likes": "1.45M",
     "total_comments": "55.45K"
   },
   "channels": {
     "Coding with Lewis": {
       "video_count": 227,
-      "total_views": 55780237,
+      "total_views": 55783651,
       "subscribers": "762K",
       "verified": true
     },
@@ -459,8 +459,8 @@
       "youtube_id": "eXOvTmEDa7Y",
       "youtube_url": "https://www.youtube.com/watch?v=eXOvTmEDa7Y",
       "thumbnail": "https://i.ytimg.com/vi/eXOvTmEDa7Y/mqdefault.jpg",
-      "views": 479849,
-      "views_formatted": "479.85K",
+      "views": 479928,
+      "views_formatted": "479.93K",
       "likes_formatted": "0",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
@@ -3335,6 +3335,21 @@
       "ytjobs_id": "954079"
     },
     {
+      "title": "The Most Famous Cleaning Software had a Backdoor...",
+      "youtube_id": "apTVeVq24Gs",
+      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
+      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
+      "views": 19473,
+      "views_formatted": "19.47K",
+      "likes_formatted": "0",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "762K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "4027729"
+    },
+    {
       "title": "5 Software Errors That Will Destroy Your Code",
       "youtube_id": "Tyw5bZMSCp4",
       "youtube_url": "https://www.youtube.com/watch?v=Tyw5bZMSCp4",
@@ -3363,21 +3378,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "3280416"
-    },
-    {
-      "title": "The Most Famous Cleaning Software had a Backdoor...",
-      "youtube_id": "apTVeVq24Gs",
-      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
-      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
-      "views": 16302,
-      "views_formatted": "16.3K",
-      "likes_formatted": "0",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "762K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "4027729"
     },
     {
       "title": "I Built a Winamp Clone on a 20-Year-old Mac",
@@ -3444,9 +3444,9 @@
       "youtube_id": "LkeMENzR9Kk",
       "youtube_url": "https://www.youtube.com/watch?v=LkeMENzR9Kk",
       "thumbnail": "https://i.ytimg.com/vi/LkeMENzR9Kk/mqdefault.jpg",
-      "views": 9522,
-      "views_formatted": "9.52K",
-      "likes_formatted": "497",
+      "views": 9686,
+      "views_formatted": "9.69K",
+      "likes_formatted": "502",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "762K",
       "channel_yt_link": "https://youtube.com/@codingwithlewis",
