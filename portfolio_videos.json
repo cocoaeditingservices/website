@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "total_videos": 327,
-    "total_views_raw": 61249534,
-    "total_views": "61.25M",
+    "total_views_raw": 61278340,
+    "total_views": "61.28M",
     "total_likes": "1.45M",
     "total_comments": "55.46K"
   },
   "channels": {
     "Coding with Lewis": {
       "video_count": 227,
-      "total_views": 55785558,
+      "total_views": 55814351,
       "subscribers": "764K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 40990,
+      "total_views": 41003,
       "subscribers": "497",
       "verified": true
     },
@@ -635,6 +635,21 @@
       "ytjobs_id": "868685"
     },
     {
+      "title": "The Database That Should Be Dead but Runs the Internet",
+      "youtube_id": "_CB_Aa2ODeM",
+      "youtube_url": "https://www.youtube.com/watch?v=_CB_Aa2ODeM",
+      "thumbnail": "https://i.ytimg.com/vi/_CB_Aa2ODeM/mqdefault.jpg",
+      "views": 365286,
+      "views_formatted": "365.29K",
+      "likes_formatted": "11.01K",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "3186370"
+    },
+    {
       "title": "10 Sorting Algorithms Easily Explained",
       "youtube_id": "rbbTd-gkajw",
       "youtube_url": "https://www.youtube.com/watch?v=rbbTd-gkajw",
@@ -708,21 +723,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "2956383"
-    },
-    {
-      "title": "The Database That Should Be Dead but Runs the Internet",
-      "youtube_id": "_CB_Aa2ODeM",
-      "youtube_url": "https://www.youtube.com/watch?v=_CB_Aa2ODeM",
-      "thumbnail": "https://i.ytimg.com/vi/_CB_Aa2ODeM/mqdefault.jpg",
-      "views": 340137,
-      "views_formatted": "340.14K",
-      "likes_formatted": "10.79K",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "764K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "3186370"
     },
     {
       "title": "I Trained an AI with 10,000 Memes",
@@ -1119,8 +1119,8 @@
       "youtube_id": "AJRGxd9cVaY",
       "youtube_url": "https://www.youtube.com/watch?v=AJRGxd9cVaY",
       "thumbnail": "https://i.ytimg.com/vi/AJRGxd9cVaY/mqdefault.jpg",
-      "views": 208841,
-      "views_formatted": "208.84K",
+      "views": 210161,
+      "views_formatted": "210.16K",
       "likes_formatted": "6.74K",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "764K",
@@ -2660,6 +2660,21 @@
       "ytjobs_id": "868664"
     },
     {
+      "title": "GitHub has a malware problem",
+      "youtube_id": "w2ID4YLbzMo",
+      "youtube_url": "https://www.youtube.com/watch?v=w2ID4YLbzMo",
+      "thumbnail": "https://i.ytimg.com/vi/w2ID4YLbzMo/mqdefault.jpg",
+      "views": 62828,
+      "views_formatted": "62.83K",
+      "likes_formatted": "0",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "2865499"
+    },
+    {
       "title": "The Emoji Programming Language 👩‍💻",
       "youtube_id": "6PDX5uQbSRM",
       "youtube_url": "https://www.youtube.com/watch?v=6PDX5uQbSRM",
@@ -2688,21 +2703,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "868675"
-    },
-    {
-      "title": "GitHub has a malware problem",
-      "youtube_id": "w2ID4YLbzMo",
-      "youtube_url": "https://www.youtube.com/watch?v=w2ID4YLbzMo",
-      "thumbnail": "https://i.ytimg.com/vi/w2ID4YLbzMo/mqdefault.jpg",
-      "views": 61896,
-      "views_formatted": "61.9K",
-      "likes_formatted": "0",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "764K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "2865499"
     },
     {
       "title": "I Revisited My Project That Broke YouTube Shorts",
@@ -2994,8 +2994,8 @@
       "youtube_id": "wAZvPXEp3ug",
       "youtube_url": "https://www.youtube.com/watch?v=wAZvPXEp3ug",
       "thumbnail": "https://i.ytimg.com/vi/wAZvPXEp3ug/mqdefault.jpg",
-      "views": 31951,
-      "views_formatted": "31.95K",
+      "views": 32052,
+      "views_formatted": "32.05K",
       "likes_formatted": "1.15K",
       "channel_name": "Coding with Lewis",
       "channel_subscribers": "764K",
@@ -3290,6 +3290,21 @@
       "ytjobs_id": "2836555"
     },
     {
+      "title": "The Most Famous Cleaning Software had a Backdoor...",
+      "youtube_id": "apTVeVq24Gs",
+      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
+      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
+      "views": 22660,
+      "views_formatted": "22.66K",
+      "likes_formatted": "0",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "4027729"
+    },
+    {
       "title": "I Brought Your Terrible App Ideas to Life",
       "youtube_id": "mJJyzUfu8Qc",
       "youtube_url": "https://www.youtube.com/watch?v=mJJyzUfu8Qc",
@@ -3303,21 +3318,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "212324"
-    },
-    {
-      "title": "The Most Famous Cleaning Software had a Backdoor...",
-      "youtube_id": "apTVeVq24Gs",
-      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
-      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
-      "views": 21369,
-      "views_formatted": "21.37K",
-      "likes_formatted": "0",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "764K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "4027729"
     },
     {
       "title": "I Overengineered a CI/CD Pipeline with 69 Absurd Steps",
@@ -4599,7 +4599,7 @@
       "youtube_id": "UloUYTnrceo",
       "youtube_url": "https://www.youtube.com/watch?v=UloUYTnrceo",
       "thumbnail": "https://i.ytimg.com/vi/UloUYTnrceo/mqdefault.jpg",
-      "views": 5167,
+      "views": 5168,
       "views_formatted": "5.17K",
       "likes_formatted": "149",
       "channel_name": "Will.",
@@ -4614,8 +4614,8 @@
       "youtube_id": "gO-f8rxTF3M",
       "youtube_url": "https://www.youtube.com/watch?v=gO-f8rxTF3M",
       "thumbnail": "https://i.ytimg.com/vi/gO-f8rxTF3M/mqdefault.jpg",
-      "views": 3972,
-      "views_formatted": "3.97K",
+      "views": 3982,
+      "views_formatted": "3.98K",
       "likes_formatted": "99",
       "channel_name": "Will.",
       "channel_subscribers": "497",
@@ -4704,7 +4704,7 @@
       "youtube_id": "aj_-P137dVw",
       "youtube_url": "https://www.youtube.com/watch?v=aj_-P137dVw",
       "thumbnail": "https://i.ytimg.com/vi/aj_-P137dVw/mqdefault.jpg",
-      "views": 1552,
+      "views": 1553,
       "views_formatted": "1.55K",
       "likes_formatted": "46",
       "channel_name": "Will.",
@@ -4734,8 +4734,8 @@
       "youtube_id": "zAjMqv3SI2g",
       "youtube_url": "https://www.youtube.com/watch?v=zAjMqv3SI2g",
       "thumbnail": "https://i.ytimg.com/vi/zAjMqv3SI2g/mqdefault.jpg",
-      "views": 1494,
-      "views_formatted": "1.49K",
+      "views": 1495,
+      "views_formatted": "1.5K",
       "likes_formatted": "41",
       "channel_name": "Will.",
       "channel_subscribers": "497",
