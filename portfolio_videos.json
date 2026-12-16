@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-15",
-    "total_videos": 327,
-    "total_views_raw": 61278340,
-    "total_views": "61.28M",
+    "updated": "2026-12-16",
+    "total_videos": 328,
+    "total_views_raw": 61305229,
+    "total_views": "61.31M",
     "total_likes": "1.45M",
-    "total_comments": "55.46K"
+    "total_comments": "55.5K"
   },
   "channels": {
     "Coding with Lewis": {
-      "video_count": 227,
-      "total_views": 55814351,
+      "video_count": 228,
+      "total_views": 55841124,
       "subscribers": "764K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 41003,
+      "total_views": 41119,
       "subscribers": "497",
       "verified": true
     },
@@ -3215,6 +3215,21 @@
       "ytjobs_id": "2741648"
     },
     {
+      "title": "Microsoft bought Skype for 8.5 BILLION… then shut it down",
+      "youtube_id": "OknbZmZR0X8",
+      "youtube_url": "https://www.youtube.com/watch?v=OknbZmZR0X8",
+      "thumbnail": "https://i.ytimg.com/vi/OknbZmZR0X8/mqdefault.jpg",
+      "views": 26042,
+      "views_formatted": "26.04K",
+      "likes_formatted": "935",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "4057380"
+    },
+    {
       "title": "The Shuffle Button is a Lie. Here's Why.",
       "youtube_id": "DypJmsL1s0o",
       "youtube_url": "https://www.youtube.com/watch?v=DypJmsL1s0o",
@@ -3260,6 +3275,21 @@
       "ytjobs_id": "1020514"
     },
     {
+      "title": "The Most Famous Cleaning Software had a Backdoor...",
+      "youtube_id": "apTVeVq24Gs",
+      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
+      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
+      "views": 23391,
+      "views_formatted": "23.39K",
+      "likes_formatted": "0",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "4027729"
+    },
+    {
       "title": "We Need to Talk about Developer Influencers",
       "youtube_id": "viqcDcJVkRQ",
       "youtube_url": "https://www.youtube.com/watch?v=viqcDcJVkRQ",
@@ -3288,21 +3318,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "2836555"
-    },
-    {
-      "title": "The Most Famous Cleaning Software had a Backdoor...",
-      "youtube_id": "apTVeVq24Gs",
-      "youtube_url": "https://www.youtube.com/watch?v=apTVeVq24Gs",
-      "thumbnail": "https://i.ytimg.com/vi/apTVeVq24Gs/mqdefault.jpg",
-      "views": 22660,
-      "views_formatted": "22.66K",
-      "likes_formatted": "0",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "764K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "4027729"
     },
     {
       "title": "I Brought Your Terrible App Ideas to Life",
@@ -4629,8 +4644,8 @@
       "youtube_id": "Ekon7xZlVPE",
       "youtube_url": "https://www.youtube.com/watch?v=Ekon7xZlVPE",
       "thumbnail": "https://i.ytimg.com/vi/Ekon7xZlVPE/mqdefault.jpg",
-      "views": 1969,
-      "views_formatted": "1.97K",
+      "views": 1975,
+      "views_formatted": "1.98K",
       "likes_formatted": "38",
       "channel_name": "Will.",
       "channel_subscribers": "497",
@@ -4854,9 +4869,9 @@
       "youtube_id": "jDcpU1PznGg",
       "youtube_url": "https://www.youtube.com/watch?v=jDcpU1PznGg",
       "thumbnail": "https://i.ytimg.com/vi/jDcpU1PznGg/mqdefault.jpg",
-      "views": 537,
-      "views_formatted": "537",
-      "likes_formatted": "13",
+      "views": 647,
+      "views_formatted": "647",
+      "likes_formatted": "14",
       "channel_name": "Will.",
       "channel_subscribers": "497",
       "channel_yt_link": "https://youtube.com/@cocoasulphur",
