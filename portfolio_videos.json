@@ -1,8 +1,8 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "total_videos": 328,
-    "total_views_raw": 61308779,
+    "total_views_raw": 61308923,
     "total_views": "61.31M",
     "total_likes": "1.45M",
     "total_comments": "55.5K"
@@ -10,7 +10,7 @@
   "channels": {
     "Coding with Lewis": {
       "video_count": 228,
-      "total_views": 55844643,
+      "total_views": 55844787,
       "subscribers": "764K",
       "verified": true
     },
@@ -3155,6 +3155,21 @@
       "ytjobs_id": "2244987"
     },
     {
+      "title": "Microsoft bought Skype for 8.5 BILLION… then shut it down",
+      "youtube_id": "OknbZmZR0X8",
+      "youtube_url": "https://www.youtube.com/watch?v=OknbZmZR0X8",
+      "thumbnail": "https://i.ytimg.com/vi/OknbZmZR0X8/mqdefault.jpg",
+      "views": 27609,
+      "views_formatted": "27.61K",
+      "likes_formatted": "979",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "4057380"
+    },
+    {
       "title": "9 AI Models Built the Same Game (Results Were Unexpected)",
       "youtube_id": "07YLWTDdStg",
       "youtube_url": "https://www.youtube.com/watch?v=07YLWTDdStg",
@@ -3168,21 +3183,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "2195088"
-    },
-    {
-      "title": "Microsoft bought Skype for 8.5 BILLION… then shut it down",
-      "youtube_id": "OknbZmZR0X8",
-      "youtube_url": "https://www.youtube.com/watch?v=OknbZmZR0X8",
-      "thumbnail": "https://i.ytimg.com/vi/OknbZmZR0X8/mqdefault.jpg",
-      "views": 27465,
-      "views_formatted": "27.47K",
-      "likes_formatted": "976",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "764K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "4057380"
     },
     {
       "title": "I Asked My Subscribers To Make The WORST Apps Possible",
