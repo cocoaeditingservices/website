@@ -1,8 +1,8 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "total_videos": 328,
-    "total_views_raw": 61308923,
+    "total_views_raw": 61308988,
     "total_views": "61.31M",
     "total_likes": "1.45M",
     "total_comments": "55.5K"
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 41141,
+      "total_views": 41206,
       "subscribers": "497",
       "verified": true
     },
@@ -4640,6 +4640,21 @@
       "ytjobs_id": "3785386"
     },
     {
+      "title": "Scientists Just Unlocked \"Quantum Teleportation\"",
+      "youtube_id": "OR1SdNy7MyE",
+      "youtube_url": "https://www.youtube.com/watch?v=OR1SdNy7MyE",
+      "thumbnail": "https://i.ytimg.com/vi/OR1SdNy7MyE/mqdefault.jpg",
+      "views": 1994,
+      "views_formatted": "1.99K",
+      "likes_formatted": "54",
+      "channel_name": "Will.",
+      "channel_subscribers": "497",
+      "channel_yt_link": "https://youtube.com/@cocoasulphur",
+      "channel_verified": true,
+      "ytjobs_channel_id": 218058,
+      "ytjobs_id": "3589223"
+    },
+    {
       "title": "How To Make Lightning Strike Exactly Where You Want",
       "youtube_id": "Ekon7xZlVPE",
       "youtube_url": "https://www.youtube.com/watch?v=Ekon7xZlVPE",
@@ -4655,27 +4670,12 @@
       "ytjobs_id": "3735466"
     },
     {
-      "title": "Scientists Just Unlocked \"Quantum Teleportation\"",
-      "youtube_id": "OR1SdNy7MyE",
-      "youtube_url": "https://www.youtube.com/watch?v=OR1SdNy7MyE",
-      "thumbnail": "https://i.ytimg.com/vi/OR1SdNy7MyE/mqdefault.jpg",
-      "views": 1940,
-      "views_formatted": "1.94K",
-      "likes_formatted": "51",
-      "channel_name": "Will.",
-      "channel_subscribers": "497",
-      "channel_yt_link": "https://youtube.com/@cocoasulphur",
-      "channel_verified": true,
-      "ytjobs_channel_id": 218058,
-      "ytjobs_id": "3589223"
-    },
-    {
       "title": "This Guy Made $2 Million Drawing Boxes",
       "youtube_id": "BtehhblZVq4",
       "youtube_url": "https://www.youtube.com/watch?v=BtehhblZVq4",
       "thumbnail": "https://i.ytimg.com/vi/BtehhblZVq4/mqdefault.jpg",
-      "views": 1772,
-      "views_formatted": "1.77K",
+      "views": 1775,
+      "views_formatted": "1.78K",
       "likes_formatted": "49",
       "channel_name": "Will.",
       "channel_subscribers": "497",
@@ -4683,6 +4683,21 @@
       "channel_verified": true,
       "ytjobs_channel_id": 218058,
       "ytjobs_id": "3625565"
+    },
+    {
+      "title": "Why Don't Games Look Like This Anymore?",
+      "youtube_id": "FfPjm9Dnf-E",
+      "youtube_url": "https://www.youtube.com/watch?v=FfPjm9Dnf-E",
+      "thumbnail": "https://i.ytimg.com/vi/FfPjm9Dnf-E/mqdefault.jpg",
+      "views": 1619,
+      "views_formatted": "1.62K",
+      "likes_formatted": "38",
+      "channel_name": "Will.",
+      "channel_subscribers": "497",
+      "channel_yt_link": "https://youtube.com/@cocoasulphur",
+      "channel_verified": true,
+      "ytjobs_channel_id": 218058,
+      "ytjobs_id": "3600373"
     },
     {
       "title": "IBM Paid Him £54,000 A Year To Stay Home",
@@ -4698,21 +4713,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 218058,
       "ytjobs_id": "3726019"
-    },
-    {
-      "title": "Why Don't Games Look Like This Anymore?",
-      "youtube_id": "FfPjm9Dnf-E",
-      "youtube_url": "https://www.youtube.com/watch?v=FfPjm9Dnf-E",
-      "thumbnail": "https://i.ytimg.com/vi/FfPjm9Dnf-E/mqdefault.jpg",
-      "views": 1617,
-      "views_formatted": "1.62K",
-      "likes_formatted": "38",
-      "channel_name": "Will.",
-      "channel_subscribers": "497",
-      "channel_yt_link": "https://youtube.com/@cocoasulphur",
-      "channel_verified": true,
-      "ytjobs_channel_id": 218058,
-      "ytjobs_id": "3600373"
     },
     {
       "title": "3D Movies Were A Cash Grab, And We Fell For It",
@@ -4794,7 +4794,7 @@
       "youtube_id": "XVv5dYnkXE8",
       "youtube_url": "https://www.youtube.com/watch?v=XVv5dYnkXE8",
       "thumbnail": "https://i.ytimg.com/vi/XVv5dYnkXE8/mqdefault.jpg",
-      "views": 1345,
+      "views": 1346,
       "views_formatted": "1.35K",
       "likes_formatted": "41",
       "channel_name": "Will.",
@@ -4929,9 +4929,9 @@
       "youtube_id": "wxcx0a5hEZ4",
       "youtube_url": "https://www.youtube.com/watch?v=wxcx0a5hEZ4",
       "thumbnail": "https://i.ytimg.com/vi/wxcx0a5hEZ4/mqdefault.jpg",
-      "views": 219,
-      "views_formatted": "219",
-      "likes_formatted": "9",
+      "views": 224,
+      "views_formatted": "224",
+      "likes_formatted": "10",
       "channel_name": "Will.",
       "channel_subscribers": "497",
       "channel_yt_link": "https://youtube.com/@cocoasulphur",
