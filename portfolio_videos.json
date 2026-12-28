@@ -1,16 +1,16 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "total_videos": 328,
-    "total_views_raw": 61350136,
-    "total_views": "61.35M",
+    "total_views_raw": 61355321,
+    "total_views": "61.36M",
     "total_likes": "1.45M",
     "total_comments": "55.52K"
   },
   "channels": {
     "Coding with Lewis": {
       "video_count": 228,
-      "total_views": 55885127,
+      "total_views": 55890305,
       "subscribers": "764K",
       "verified": true
     },
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 41269,
+      "total_views": 41276,
       "subscribers": "499",
       "verified": true
     },
@@ -2105,6 +2105,21 @@
       "ytjobs_id": "868669"
     },
     {
+      "title": "Every Developer needs a screen like this",
+      "youtube_id": "g35VnTUNQic",
+      "youtube_url": "https://www.youtube.com/watch?v=g35VnTUNQic",
+      "thumbnail": "https://i.ytimg.com/vi/g35VnTUNQic/mqdefault.jpg",
+      "views": 99873,
+      "views_formatted": "99.87K",
+      "likes_formatted": "2K",
+      "channel_name": "Coding with Lewis",
+      "channel_subscribers": "764K",
+      "channel_yt_link": "https://youtube.com/@codingwithlewis",
+      "channel_verified": true,
+      "ytjobs_channel_id": 50058,
+      "ytjobs_id": "3615699"
+    },
+    {
       "title": "Let’s build a Web App 👩‍💻 #developer #tech #coder #python #javascript #software #technology",
       "youtube_id": "_iU3NyGpKjI",
       "youtube_url": "https://www.youtube.com/watch?v=_iU3NyGpKjI",
@@ -2118,21 +2133,6 @@
       "channel_verified": true,
       "ytjobs_channel_id": 50058,
       "ytjobs_id": "637430"
-    },
-    {
-      "title": "Every Developer needs a screen like this",
-      "youtube_id": "g35VnTUNQic",
-      "youtube_url": "https://www.youtube.com/watch?v=g35VnTUNQic",
-      "thumbnail": "https://i.ytimg.com/vi/g35VnTUNQic/mqdefault.jpg",
-      "views": 94695,
-      "views_formatted": "94.7K",
-      "likes_formatted": "1.91K",
-      "channel_name": "Coding with Lewis",
-      "channel_subscribers": "764K",
-      "channel_yt_link": "https://youtube.com/@codingwithlewis",
-      "channel_verified": true,
-      "ytjobs_channel_id": 50058,
-      "ytjobs_id": "3615699"
     },
     {
       "title": "When DevOps goes too far 💻 #ad #programming #tech #software #code",
@@ -4599,7 +4599,7 @@
       "youtube_id": "QC2pbLfLXOw",
       "youtube_url": "https://www.youtube.com/watch?v=QC2pbLfLXOw",
       "thumbnail": "https://i.ytimg.com/vi/QC2pbLfLXOw/mqdefault.jpg",
-      "views": 6888,
+      "views": 6890,
       "views_formatted": "6.89K",
       "likes_formatted": "293",
       "channel_name": "Will.",
@@ -4614,7 +4614,7 @@
       "youtube_id": "UloUYTnrceo",
       "youtube_url": "https://www.youtube.com/watch?v=UloUYTnrceo",
       "thumbnail": "https://i.ytimg.com/vi/UloUYTnrceo/mqdefault.jpg",
-      "views": 5170,
+      "views": 5174,
       "views_formatted": "5.17K",
       "likes_formatted": "149",
       "channel_name": "Will.",
@@ -4914,8 +4914,8 @@
       "youtube_id": "c_uPtMC5ewQ",
       "youtube_url": "https://www.youtube.com/watch?v=c_uPtMC5ewQ",
       "thumbnail": "https://i.ytimg.com/vi/c_uPtMC5ewQ/mqdefault.jpg",
-      "views": 335,
-      "views_formatted": "335",
+      "views": 336,
+      "views_formatted": "336",
       "likes_formatted": "13",
       "channel_name": "Will.",
       "channel_subscribers": "499",
