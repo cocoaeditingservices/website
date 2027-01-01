@@ -1,8 +1,8 @@
 {
   "portfolio_stats": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "total_videos": 328,
-    "total_views_raw": 61396336,
+    "total_views_raw": 61396351,
     "total_views": "61.4M",
     "total_likes": "1.45M",
     "total_comments": "55.55K"
@@ -28,7 +28,7 @@
     },
     "Will.": {
       "video_count": 26,
-      "total_views": 41309,
+      "total_views": 41324,
       "subscribers": "499",
       "verified": true
     },
@@ -4644,8 +4644,8 @@
       "youtube_id": "OR1SdNy7MyE",
       "youtube_url": "https://www.youtube.com/watch?v=OR1SdNy7MyE",
       "thumbnail": "https://i.ytimg.com/vi/OR1SdNy7MyE/mqdefault.jpg",
-      "views": 2006,
-      "views_formatted": "2.01K",
+      "views": 2021,
+      "views_formatted": "2.02K",
       "likes_formatted": "54",
       "channel_name": "Will.",
       "channel_subscribers": "499",
